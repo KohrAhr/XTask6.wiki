@@ -1,5 +1,8 @@
 Welcome to the XTask6 wiki!
 
+## How to install and run the system
+[How to install and run](https://github.com/KohrAhr/XTask6/blob/master/Docs/How%20to%20install%20and%20run.txt)
+
 ## Architectural view
 ![Architectural view](https://raw.githubusercontent.com/KohrAhr/XTask6/master/Docs/X5.drawio.svg)
 
