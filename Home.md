@@ -12,3 +12,8 @@ Welcome to the XTask6 wiki!
 
 ## Broker and Executor at Work
 ![Broker and Executor at Work](https://1click.lv/github/xtask6/BrokerAndExecutorAtWork.jpg)
+
+## Executor completed
+![Executor completed](https://1click.lv/github/xtask6/ExecutorCompleted.jpg)
+
+
