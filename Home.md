@@ -16,4 +16,8 @@ Welcome to the XTask6 wiki!
 ## Executor completed
 ![Executor completed](https://1click.lv/github/xtask6/ExecutorCompleted.jpg)
 
+## Test run
+
+Over 27Mln of Logical records from files saved into Db, completed in less than 2 hours. 
+Summary size of incoming files 24 GByte, size of some files was 4GByte and 6GByte.
 
